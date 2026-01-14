@@ -1,0 +1,4 @@
+aiogram==3.*
+python-dotenv==1.*
+APScheduler==3.10.*
+openai==1.*

@@ -1,0 +1,15 @@
+services:
+  fortune-bot:
+    build: .
+    container_name: fortune-cookie-bot
+    env_file:
+      - .env
+    environment:
+      TZ: ${TZ:-Europe/Tallinn}
+      DB_PATH: /app/data/bot.db
+    volumes:
+      - fortune_bot_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  fortune_bot_data:
