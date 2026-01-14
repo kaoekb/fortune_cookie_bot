@@ -78,7 +78,7 @@ async def break_cookie(cq: CallbackQuery):
 
     await cq.answer("Ломаю печеньку…")
     text = await asyncio.to_thread(gpt.generate, tz)
-    await cq.message.answer(f"🥠 Предсказание:\n\n{text}", reply_markup=main_kb())
+    await cq.message.answer(f"\n\n🥠 Предсказание:\n\n{text}\n\n", reply_markup=main_kb())
 
 @dp.callback_query(F.data == "daily:setup")
 async def daily_setup(cq: CallbackQuery, state: FSMContext):
