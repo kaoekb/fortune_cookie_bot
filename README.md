@@ -27,7 +27,7 @@ Telegram-бот на `aiogram`, который генерирует коротк
 BOT_TOKEN=your_telegram_bot_token
 OPENAI_API_KEY=your_openai_api_key
 OPENAI_MODEL=gpt-4o-mini
-TZ=Europe/Tallinn
+TZ=Europe/Moscow
 DB_PATH=/app/data/bot.db
 ```
 
@@ -39,7 +39,7 @@ DB_PATH=/app/data/bot.db
 Опциональные:
 
 - `OPENAI_MODEL` - модель OpenAI (по умолчанию `gpt-4o-mini`).
-- `TZ` - таймзона по умолчанию (по умолчанию `Europe/Tallinn`).
+- `TZ` - таймзона по умолчанию (по умолчанию `Europe/Moscow`).
 - `DB_PATH` - путь к SQLite-файлу (по умолчанию `/app/data/bot.db`).
 
 ## Локальный запуск (без Docker)

@@ -23,7 +23,7 @@ load_dotenv()
 BOT_TOKEN = os.environ["BOT_TOKEN"]
 OPENAI_API_KEY = os.environ["OPENAI_API_KEY"]
 OPENAI_MODEL = os.getenv("OPENAI_MODEL", "gpt-4o-mini")
-DEFAULT_TZ = os.getenv("TZ", "Europe/Tallinn")
+DEFAULT_TZ = os.getenv("TZ", "Europe/Moscow")
 
 TIME_RE = re.compile(r"^([01]\d|2[0-3]):([0-5]\d)$")
 

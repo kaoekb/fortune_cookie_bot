@@ -5,7 +5,7 @@ services:
     env_file:
       - .env
     environment:
-      TZ: ${TZ:-Europe/Tallinn}
+      TZ: ${TZ:-Europe/Moscow}
       DB_PATH: /app/data/bot.db
     volumes:
       - fortune_bot_data:/app/data

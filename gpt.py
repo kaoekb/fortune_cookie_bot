@@ -25,7 +25,7 @@ class FortuneGPT:
         self.client = OpenAI(api_key=api_key)
         self.model = model
 
-    def generate(self, tz: str = "Europe/Tallinn") -> str:
+    def generate(self, tz: str = "Europe/Moscow") -> str:
         now = datetime.now(ZoneInfo(tz))
         season = season_for_month(now.month)
         part = daypart(now.hour)
