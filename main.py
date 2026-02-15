@@ -9,6 +9,7 @@ from aiogram.types import Message, CallbackQuery
 from aiogram.filters import CommandStart
 from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
+from aiogram.client.default import DefaultBotProperties
 
 from apscheduler.schedulers.asyncio import AsyncIOScheduler
 from apscheduler.triggers.cron import CronTrigger
@@ -122,8 +123,10 @@ async def on_startup(bot: Bot):
 
 async def main():
     init_db()
-    bot = Bot(BOT_TOKEN)
-
+    bot = Bot(
+        BOT_TOKEN,
+        default=DefaultBotProperties(parse_mode="Markdown"),
+    )
     scheduler.start()
     await on_startup(bot)
 
